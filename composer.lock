@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "37a8e61308b9b6f49cb9835f477f0c64",
+    "content-hash": "cada79c94baeb96bc9681ed75a55aee1",
     "packages": [
         {
             "name": "getkirby/composer-installer",
@@ -52,6 +52,50 @@
                 }
             ],
             "time": "2020-12-28T12:54:39+00:00"
+        },
+        {
+            "name": "peripteraptos/hyperwind",
+            "version": "v1.0.1",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/peripteraptos/hyperwind.git",
+                "reference": "9268dbb74d238ada6e458b2ec2b0dc7a2e8fdc7f"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/peripteraptos/hyperwind/zipball/9268dbb74d238ada6e458b2ec2b0dc7a2e8fdc7f",
+                "reference": "9268dbb74d238ada6e458b2ec2b0dc7a2e8fdc7f",
+                "shasum": ""
+            },
+            "require-dev": {
+                "phpunit/phpunit": "^12"
+            },
+            "type": "library",
+            "autoload": {
+                "files": [
+                    "src/evaluate_classname.php",
+                    "src/styled.php",
+                    "src/wx.php"
+                ],
+                "psr-4": {
+                    "peripteraptos\\Hyperwind\\": "src/"
+                }
+            },
+            "notification-url": "https://packagist.org/downloads/",
+            "license": [
+                "MIT"
+            ],
+            "authors": [
+                {
+                    "name": "Benedikt Ackermann",
+                    "email": "benacke@gmail.com"
+                }
+            ],
+            "support": {
+                "issues": "https://github.com/peripteraptos/hyperwind/issues",
+                "source": "https://github.com/peripteraptos/hyperwind/tree/v1.0.1"
+            },
+            "time": "2025-11-17T17:42:42+00:00"
         }
     ],
     "packages-dev": [],
