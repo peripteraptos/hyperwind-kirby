@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "cada79c94baeb96bc9681ed75a55aee1",
+    "content-hash": "15373d2d96146971aa7c6b4a582c7e66",
     "packages": [
         {
             "name": "getkirby/composer-installer",
@@ -55,16 +55,16 @@
         },
         {
             "name": "peripteraptos/hyperwind",
-            "version": "v1.0.1",
+            "version": "v1.0.2",
             "source": {
                 "type": "git",
                 "url": "https://github.com/peripteraptos/hyperwind.git",
-                "reference": "9268dbb74d238ada6e458b2ec2b0dc7a2e8fdc7f"
+                "reference": "bcda542b72bc95417debfa1677b7857af573c900"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/peripteraptos/hyperwind/zipball/9268dbb74d238ada6e458b2ec2b0dc7a2e8fdc7f",
-                "reference": "9268dbb74d238ada6e458b2ec2b0dc7a2e8fdc7f",
+                "url": "https://api.github.com/repos/peripteraptos/hyperwind/zipball/bcda542b72bc95417debfa1677b7857af573c900",
+                "reference": "bcda542b72bc95417debfa1677b7857af573c900",
                 "shasum": ""
             },
             "require-dev": {
@@ -93,9 +93,9 @@
             ],
             "support": {
                 "issues": "https://github.com/peripteraptos/hyperwind/issues",
-                "source": "https://github.com/peripteraptos/hyperwind/tree/v1.0.1"
+                "source": "https://github.com/peripteraptos/hyperwind/tree/v1.0.2"
             },
-            "time": "2025-11-17T17:42:42+00:00"
+            "time": "2025-11-19T18:12:06+00:00"
         }
     ],
     "packages-dev": [],
