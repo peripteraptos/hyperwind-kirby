@@ -14,11 +14,6 @@
     "getkirby/composer-installer": "^1.1",
     "peripteraptos/hyperwind": "^1.0"
   },
-  "autoload": {
-    "psr-4": {
-      "Superwoman\\Superplugin\\": "src/"
-    }
-  },
   "config": {
     "optimize-autoloader": true,
     "allow-plugins": {
